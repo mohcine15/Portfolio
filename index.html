@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mohcine Salhi — Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+</head>
+<body>
+
+  <!-- Canvas background (particles / lines) -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- HEADER -->
+  <header class="header" role="banner">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Mohcine Salhi Portfolio">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">Mohcine <strong>Salhi</strong></span>
+      </a>
+
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Hire Me</a>
+      </nav>
+
+      <button id="menu-toggle" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <i class="bx bx-menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="hero section reveal" data-section>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">Hi, I'm <span class="accent">Mohcine</span></h1>
+          <p class="hero-sub">A <span class="typing" aria-live="polite"></span></p>
+          <p class="hero-desc">Fullstack developer building clean, high-performance web apps with modern UX — React, Spring Boot, PHP .</p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#contact">Hire Me</a>
+            <a class="btn btn-outline" href="#projects">See Projects</a>
+          </div>
+
+          <div class="social small">
+            <a href="#" aria-label="Github"><i class="bx bxl-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bx bxl-linkedin-square"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bx bxl-instagram-alt"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="false">
+          <div class="glass-portrait">
+            <img src="IMG.png" alt="Mohcine Salhi portrait" class="portrait-img">
+            <div class="glow-ring"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section reveal" data-section>
+      <div class="container about-grid">
+        <div class="card glass about-card">
+          <h2>About Me</h2><br>
+          <h3 class="accent-sub">Fullstack Developer</h3><br>
+          <p>Full-stack engineer focused on creating scalable systems and polished user experiences.
+I design efficient front-end interfaces, build high-performance back-end services, and automate the entire delivery pipeline using modern DevOps tools.</p><br>
+          <ul class="about-list"><br>
+            <h4>Expertise</h4>
+            <li>React, TypeScript – SPA, UI/UX, components architecture</li>
+            <li>Spring Boot, Java – API design, security, microservices</li>
+            <li>Docker, CI/CD – GitHub Actions</li>
+            <li>Cloud Deployments </li>
+          </ul>
+        </div>
+
+        <div class="card stats-card">
+          
+          <div class="stat">
+            <h4>10+</h4>
+            <p>Projects</p>
+          </div>
+          <div class="stat">
+            <h4>5+</h4>
+            <p>Clients</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services section reveal" data-section>
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="cards-grid services-grid">
+          <article class="card service-card tilt" data-tilt>
+            <i class="bx bx-code icon"></i>
+            <h3>Web Development</h3>
+            <p>Modern, responsive SPA with React / TypeScript and pixel-perfect UI.</p>
+          </article>
+
+          <article class="card service-card tilt" data-tilt>
+            <i class="bx bx-server icon"></i>
+            <h3>Backend & APIs</h3>
+            <p>Robust REST APIs with Spring Boot, authentication and database design.</p>
+          </article>
+
+          <article class="card service-card tilt" data-tilt>
+            <i class="bx bx-rocket icon"></i>
+           <h3>Front-End Development</h3>
+<p>Modern, responsive interfaces built with React, TypeScript and optimized UX.</p>
+
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section reveal" data-section>
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="cards-grid projects-grid">
+          <article class="card project-card tilt" data-tilt>
+            <div class="meta">
+              <i class="bx bx-code-alt"></i>
+              <span>React + Spring Boot</span>
+            </div>
+            <h3>Project 1</h3>
+            <p>Fullstack ticketing app with secure auth and automated processes. Fast, scalable and robust.</p>
+
+          </article>
+
+          <article class="card project-card tilt" data-tilt>
+            <div class="meta">
+              <i class="bx bx-cloud-lightning"></i>
+              <span>API Platform</span>
+            </div>
+            <h3>Project 2</h3>
+            <p>Microservice-based API with orchestration, monitoring and observability.</p>
+          </article>
+
+          <article class="card project-card tilt" data-tilt>
+            <div class="meta">
+              <i class="bx bx-rocket"></i>
+              <span>Cloud CI/CD</span>
+            </div>
+            <h3>Project 3</h3>
+            <p>Automated CI/CD pipelines, containerization and zero-downtime deploys.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section reveal" data-section>
+      <div class="container contact-grid">
+        <div class="card glass contact-card">
+          <h2>Contact Me</h2>
+          <p>Want to collaborate? Send me a message.</p>
+
+          <form id="contact-form" class="contact-form" onsubmit="sendEmail(event)">
+            <input type="text" id="name" name="from_name" placeholder="Your name" required>
+            <input type="email" id="email" name="from_email" placeholder="Your email" required>
+            <textarea id="message" name="message" placeholder="Your message" required></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="reset" class="btn btn-outline">Reset</button>
+            </div>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="card info-card glass">
+          <h3>Get in touch</h3>
+          <p>Email: <a href="mailto:you@example.com">salhimohcine7@gmail.com</a></p>
+          <p>Location: Morocco</p>
+          <p>Mobile: 0655848670</p>
+          <p>Available for freelance & remote work.</p>
+          <div class="social">
+            <a href="#" aria-label="Github"><i class="bx bxl-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bx bxl-linkedin-square"></i></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mohcine Salhi — All rights reserved.</p>
+      <nav class="footer-nav" aria-label="footer">
+        <a href="#home">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+</body>
+</html>
